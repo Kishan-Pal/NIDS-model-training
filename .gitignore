@@ -1,0 +1,14 @@
+# ignore datasets
+datasets/
+
+# ignore .csv files
+*.csv
+
+# ignore ipynb checkpoints
+.ipynb_checkpoints
+
+# ignore pkl files
+*.pkl
+
+# ignore pth files
+*.pth

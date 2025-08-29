@@ -1,0 +1,3 @@
+Time_To_Live, Rate, psh_flag_number, ack_count, syn_count, rst_count, TCP, UDP, ICMP, Std, Tot size, IAT, DNS, ARP, IPv
+
+features = ["Time_To_Live", "Rate", "psh_flag_number", "ack_count", "syn_count", "rst_count", "DNS", "TCP", "UDP", "ARP", "ICMP", "IPv", "Std", "Tot size", "IAT",]

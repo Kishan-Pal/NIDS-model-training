@@ -1,0 +1,39 @@
+Rate               0.715079
+IAT                0.080002
+Header_Length      0.018836
+UDP                0.015715
+Tot size           0.014045
+Protocol Type      0.013664
+Std                0.013657
+Variance           0.012833
+Time_To_Live       0.012458
+AVG                0.012072
+Tot sum            0.011782
+ack_flag_number    0.010087
+Max                0.010056
+ack_count          0.008856
+syn_flag_number    0.007621
+rst_flag_number    0.007259
+syn_count          0.006800
+rst_count          0.006071
+TCP                0.005823
+ICMP               0.005676
+psh_flag_number    0.005333
+HTTPS              0.002327
+Min                0.000665
+IPv                0.000639
+DNS                0.000619
+ARP                0.000556
+LLC                0.000507
+Number             0.000270
+HTTP               0.000203
+fin_flag_number    0.000119
+fin_count          0.000114
+DHCP               0.000061
+SMTP               0.000043
+Telnet             0.000039
+SSH                0.000038
+IRC                0.000037
+cwr_flag_number    0.000022
+ece_flag_number    0.000012
+IGMP               0.000004

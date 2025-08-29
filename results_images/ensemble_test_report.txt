@@ -1,0 +1,33 @@
+Ensemble Test Accuracy: 0.8293412366613261
+
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.95      0.97      0.96     37607
+           1       0.65      0.81      0.72    416676
+           2       0.92      0.83      0.87   1066764
+
+    accuracy                           0.83   1521047
+   macro avg       0.84      0.87      0.85   1521047
+weighted avg       0.85      0.83      0.83   1521047
+
+Confusion Matrix:
+[[ 36560    784    263]
+ [   585 339526  76565]
+ [  1274 180109 885381]]
+-------------------------------------------------------------------------------------
+Binary Accuracy: 0.998089473895284
+Binary Confusion Matrix:
+ [[  36560    1047]
+ [   1859 1481581]]
+
+Binary Classification Report:
+               precision    recall  f1-score   support
+
+   Benign(0)       0.95      0.97      0.96     37607
+   Attack(1)       1.00      1.00      1.00   1483440
+
+    accuracy                           1.00   1521047
+   macro avg       0.98      0.99      0.98   1521047
+weighted avg       1.00      1.00      1.00   1521047
+
