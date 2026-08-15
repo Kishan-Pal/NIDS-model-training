@@ -12,3 +12,9 @@ datasets/
 
 # ignore pth files
 *.pth
+
+packets_pcap
+pcap_files
+*.npy
+*.zip
+*.json

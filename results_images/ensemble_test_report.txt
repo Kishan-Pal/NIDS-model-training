@@ -31,3 +31,13 @@ Binary Classification Report:
    macro avg       0.98      0.99      0.98   1521047
 weighted avg       1.00      1.00      1.00   1521047
 
+
+              precision    recall    f1-score   support
+
+Normal (0)     0.9516     0.9722     0.9618     37,607
+Attack (1)     0.9993     0.9987     0.9990  1,483,440
+
+accuracy                           0.9981  1,521,047
+macro avg       0.9755     0.9854     0.9804  1,521,047
+weighted avg    0.9981     0.9981     0.9981  1,521,047
+
